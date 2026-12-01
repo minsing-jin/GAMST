@@ -234,6 +234,8 @@ Verified locally: **116 Python tests**, **3 JavaScript client tests**, wheel ins
 | [Evaluation](docs/evaluation.md) | Hardware checks and evaluation gates |
 | [Completion audit](docs/completion-audit.md) | Implemented, missing, and unverified requirements |
 | [GitHub publishing](docs/github-push.md) | Publish the delivery bundle from a connected host |
+| [Product thesis](docs/product-thesis.md) | Problem definition, scope, architecture, differentiation and evaluation |
+| [Implementation backlog](docs/implementation-backlog.md) | GitHub-issue-ready milestones; canonical backlog while Issues are disabled |
 
 ## 📄 License
 
